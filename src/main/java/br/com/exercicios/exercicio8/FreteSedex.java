@@ -2,7 +2,7 @@ package br.com.exercicios.exercicio8;
 
 import java.math.BigDecimal;
 
-public class Sedex implements CalculadoraFrete {
+public class FreteSedex implements CalculadoraFrete {
     @Override public BigDecimal calcular(Pedido pedido) {
         validarCep(pedido.getCep());
         return new BigDecimal("30.00");

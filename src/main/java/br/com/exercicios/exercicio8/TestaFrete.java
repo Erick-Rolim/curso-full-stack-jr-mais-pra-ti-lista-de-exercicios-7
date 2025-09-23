@@ -5,10 +5,10 @@ import java.util.List;
 
 public class TestaFrete {
     public static void main(String[] args) {
-        Pedido p = new Pedido("01001000", List.of("item1"), new Sedex());
+        Pedido p = new Pedido("01001000", List.of("item1"), new FreteSedex());
         System.out.println("Frete Sedex: " + p.calcularFrete());
 
-        p = new Pedido("01001000", List.of("item1"), new Pac());
+        p = new Pedido("01001000", List.of("item1"), new FretePac());
         System.out.println("Frete Pac: " + p.calcularFrete());
 
         // estratégia via lambda: frete grátis acima de 2 itens

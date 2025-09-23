@@ -15,6 +15,7 @@ public final class Dinheiro {
     }
     public BigDecimal getValor() { return valor; }
     public Moeda getMoeda() { return moeda; }
-    @Override public boolean equals(Object o) { if (this == o) return true; if (!(o instanceof Dinheiro)) return false; Dinheiro d = (Dinheiro) o; return valor.equals(d.valor) && moeda == d.moeda; }
+    @Override public boolean equals(Object o) { if (this == o) return true; if (!(o instanceof Dinheiro)) return false;
+        Dinheiro d = (Dinheiro) o; return valor.equals(d.valor) && moeda == d.moeda; }
     @Override public int hashCode() { return Objects.hash(valor, moeda); }
 }
